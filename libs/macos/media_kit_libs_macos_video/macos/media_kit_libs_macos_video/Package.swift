@@ -24,26 +24,26 @@ let libmpvTargets = [
     "Xml2"
 ]
 
-let libmpvArtifactBase = "https://github.com/media-kit/libmpv-darwin-build/releases/download/v0.7.2/libmpv-xcframeworks_v0.7.2_macos-universal-video-default"
+let libmpvArtifactBase = "https://github.com/media-kit/libmpv-darwin-build/releases/download/v0.7.2/libmpv-xcframeworks_v0.7.2_macos-universal-video-full"
 let libmpvChecksums = [
-    "Ass": "a2ee62e663698533443b160dce1f1a9e5806df5cbb80d632abdafca5fa857cff",
-    "Avcodec": "5249e4ca10b8176ab7f3b353300a7cdedee0beec85a301ac7171db2cae49890a",
-    "Avfilter": "58ad9ea3ec51013e9b051a5836d992d9c18c7a832568b705be37d9a2085c234f",
-    "Avformat": "302601edb397ac0845a9ded886615ab8f9689807b0d2987056e1d8a20d590370",
-    "Avutil": "1a3e9e3952807793477b491a2ea5832a67a316021fb2be92fc87fb5890bd4fbb",
-    "Dav1d": "a16c707091b643a2356d4393e9310ec9a4782076676442a7c3edb7debd6a2eea",
-    "Freetype": "55250debc9ebdb68529630ba00f9e5c19875ee6dd75f1c8556d0f8ef3ff82857",
-    "Fribidi": "46a684eb89ebc69712b7e623aedb151745a799f4e4dd81306c3b9fe1502cdc1d",
-    "Harfbuzz": "f91b9609e1e4383678d4a1cbb6e376d19e11bbf81410bc20b1d7f942a1147a33",
-    "Mbedcrypto": "4620bae7d478aed05c33ea43c0baa040691a97fff76ed6a2919a5324d2ff09a2",
-    "Mbedtls": "e51e42c65b914433c2822677cecc5289adbabd365bc0b6df17bd3bbe17ab113a",
-    "Mbedx509": "fb76ec7dcd8c145a6f8140ee801dcd93492b5e5b0555233154cf0a2f220b09dd",
-    "Mpv": "5884589503b2dc7380666cc2bdc370be79a2e67cafe1159941901ef4e099ba90",
-    "Png16": "5606ce2919f3fa1e8b0190c4ed62322ae5555e66eea2716d91c53fd526c79c96",
-    "Swresample": "62f3ac54a07b370ac5146d676a5a75321908b19ece546a4e3b1ed2c3f3213166",
-    "Swscale": "26201930bfb7bfcd02eea2ad78a3d6bcf593e85bb1a894cf3925316800f3c54a",
-    "Uchardet": "14beb98e593abdda240c057f0098eefd2231849a20b084145e00a3c8894e0b86",
-    "Xml2": "af478e048164312c9f53ec8b5e870679e52290b6ebb3ff472c31367db0b0e2ce"
+    "Ass": "0ee559f5e0cb2d35c250e62c4d9d057199709ee17870b9abd4cd4929090cb210",
+    "Avcodec": "63b32711fe66d521e7a49ffe62017da69b04144a6500189c1c881b16f11ac6e6",
+    "Avfilter": "6dbbc45634855862c96d0bfcc1815a002f03024526e4fdfba89583d4cf914de7",
+    "Avformat": "cdd440c57bf03b506ebc8c2984cb99f553d70041e8135525c38d130cc159457d",
+    "Avutil": "b4752298f42e41d644f3abaef27d5ef251cab8784da97056048f9f1697d12f14",
+    "Dav1d": "6aa886a23d17c1312f012641b5b123dd1232f2443f4623906727a963d7daca21",
+    "Freetype": "c4cfced16310e1634d50394dabeeec748a5698b4c06cd2133377b5d64e34cfa5",
+    "Fribidi": "087811a9d19b202d6a9c25d23db2c58290cd7a679f7cb077cd5f2c53f9473114",
+    "Harfbuzz": "8c5dfdb344d2b4d3f86f4d1a9593e85154e93ce23716658631b3f7904f22960b",
+    "Mbedcrypto": "f8c85c0625be663a32f6ab0a7ad5b38bab13bdc0ea672f562367604d28f8fda5",
+    "Mbedtls": "1329b3d4cec58dce99fdad8d41aad623c358fe1e999a2a7be75cb551a1ac2d7c",
+    "Mbedx509": "23fd99acc07f263a72917bd448f48cdfcd5255fd07b21cfdf38114c1ac4eaf1e",
+    "Mpv": "86748823569ba702b50f87914e5c612a3f2d87fc1d58cfffd03523e5b0cd2a55",
+    "Png16": "60fdf6f2b6c49cf24c23f3e2170e59403ffab373a7cdad0490d0fea679746f5f",
+    "Swresample": "f2107170d123d43a9c42c1461eb567f4f8389097d55c78697d4be78377b75899",
+    "Swscale": "4d397f8be6f1bc1da9d4bcb854cfdb4a96852025c61b07b34874a864c0386e09",
+    "Uchardet": "5c665a0331589ed675cabe80593d337d6313b2c5dbf75d20c925b7440026ab42",
+    "Xml2": "11cca0d5726c7401f0d86a03ee0c1df25d7fd661e0d7cadf84ce3804337f3282"
 ]
 let libmpvProductTargets: [String] = ["media_kit_libs_macos_video"] + libmpvTargets
 
